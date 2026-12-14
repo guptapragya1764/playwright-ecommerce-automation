@@ -1,0 +1,36 @@
+{
+  "name": "playwright-ecommerce-automation",
+  "version": "1.0.0",
+  "description": "Production-style Playwright and TypeScript automation framework for e-commerce applications, featuring end-to-end testing, reusable architecture, CI/CD and comprehensive reporting.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "test:chromium": "playwright test --project=chromium",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noemit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guptapragya1764/playwright-ecommerce-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/guptapragya1764/playwright-ecommerce-automation/issues"
+  },
+  "homepage": "https://github.com/guptapragya1764/playwright-ecommerce-automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
